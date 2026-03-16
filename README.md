@@ -36,5 +36,9 @@ Built with HTML, CSS, and JavaScript.
 
 🔗 [View Project](https://github.com/Oj-Lola/Anime-Website)
 
-### 🔐 Wireshark Network Analysis (Coming Soon)
-*(Currently working on my first network traffic analysis project)*
+### 🔐 Wireshark Network Traffic Analysis
+A hands-on network traffic analysis project capturing and analyzing 
+live traffic using Wireshark. Covers DNS analysis, TCP connections, 
+TLS encryption detection, and third-party service identification.
+
+🔗 [View Project](https://github.com/Oj-Lola/Wireshark-Network-Analysis)
